@@ -1,0 +1,26 @@
+﻿# 敏感配置
+.env
+*.key
+config.local.py
+
+# 数据文件
+*.xlsx
+*.xls
+*.csv
+*.json
+data/
+**/__pycache__/
+*.pyc
+
+# IDE/OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# 运行日志
+*.log
+analysis_output/
+reports/
